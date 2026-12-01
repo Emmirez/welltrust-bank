@@ -6,6 +6,7 @@ import {
   getUserById,
   approveUser,
   rejectUser,
+  updateUserStatus,
   updateUserLimits,
   updateUserAddress,
   adjustBalance,
