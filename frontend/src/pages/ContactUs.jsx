@@ -14,7 +14,7 @@ import Footer from "../components/Footer";
 
 const contactInfo = [
   { icon: Mail, title: "Email", detail: "support@welltrustbank.com" },
-  { icon: Phone, title: "Phone", detail: "+1 (863) 333-9415" },
+  { icon: Phone, title: "Phone", detail: "+41 44 530 20 890" },
   {
     icon: MapPin,
     title: "Headquarters",
